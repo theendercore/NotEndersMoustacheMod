@@ -8,8 +8,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import com.theendercore.not_enders_moustache.client.NotEndersMoustacheClient;
 
+import static com.theendercore.not_enders_moustache.client.NotEndersMoustacheClient.MOUSTACHE_KEY;
 import static com.theendercore.not_enders_moustache.client.util.HelpersKt.isEnder;
 
 
@@ -21,6 +21,6 @@ public class AvatarRendererMixin<AvatarlikeEntity extends Avatar & ClientAvatarE
             at = @At(value = "INVOKE", target = "Lnet/minecraft/client/entity/ClientAvatarEntity;showExtraEars()Z")
     )
     void extractMoustacheState(AvatarlikeEntity avatar, AvatarRenderState state, float f, CallbackInfo ci) {
-        state.setData(NotEndersMoustacheClient.MOUSTACHE_KEY, isEnder(avatar));
+        state.setData(MOUSTACHE_KEY, isEnder(avatar));
     }
 }

@@ -4,8 +4,7 @@
   "package": "com.theendercore.not_enders_moustache.mixin.client",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "AvatarRendererMixin",
-    "MannequinAccessor"
+    "AvatarRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
