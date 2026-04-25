@@ -1,2 +1,2 @@
-# The TeamVoided Template
-Template mod by TeamVoided
+# Not Enders Moustache Mod
+No moustaches here officer

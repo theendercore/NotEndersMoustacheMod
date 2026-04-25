@@ -4,9 +4,12 @@
   "package": "org.teamvoided.template.mixin.client",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ExampleMixin"
+    "AvatarRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
-  }
+  },
+  "mixins": [
+    "MannequinAccessor"
+  ]
 }

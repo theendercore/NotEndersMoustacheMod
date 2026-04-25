@@ -44,11 +44,10 @@ dependencies {
     // Compatibility
     // Runtime
     modImplementation(libs.modmenu)
-    modCompileOnly("${libs.emi.get()}:api")
-    modLocalRuntime(libs.emi)
     // Testing
-    modImplementation(libs.creative.works)
-    modImplementation(libs.imguimc)
+    modImplementation(libs.creative.works){
+        isTransitive = false
+    }
 }
 
 val username = "vDev"
@@ -56,8 +55,6 @@ val uuid = iridium.fetchUUID(username) // Dev & vDev will always be null
 
 loom {
     splitEnvironmentSourceSets()
-    accessWidenerPath.set(File("src/main/resources/${iridium.modId}.classtweaker"))
-
     mods {
         register(iridium.modId) {
             sourceSet(sourceSets.main.get())
