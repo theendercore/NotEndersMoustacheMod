@@ -7,9 +7,11 @@
     "fabric-datagen": [
       {
         "adapter": "kotlin",
-        "value": "org.teamvoided.template.datagen.TemplateData"
+        "value": "com.theendercore.not_enders_moustache.datagen.NotEndersMoustacheData"
       }
     ]
   },
-  "mixins": [ "template.datagen.mixins.json" ]
+  "mixins": [
+    "not_enders_moustache.datagen.mixins.json"
+  ]
 }

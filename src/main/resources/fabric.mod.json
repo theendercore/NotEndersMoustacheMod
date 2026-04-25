@@ -9,13 +9,13 @@
     "client": [
       {
         "adapter": "kotlin",
-        "value": "org.teamvoided.template.client.NotEndersMoustacheClient::init"
+        "value": "com.theendercore.not_enders_moustache.client.NotEndersMoustacheClient::init"
       }
     ]
   },
   "mixins": [
     {
-      "config": "template.client.mixins.json",
+      "config": "not_enders_moustache.client.mixins.json",
       "environment": "client"
     }
   ],
@@ -34,5 +34,5 @@
     "discord": "${discord_invite}"
   },
   "license": "${license}",
-  "icon": "assets/template/icon.png"
+  "icon": "assets/not_enders_moustache/icon.png"
 }

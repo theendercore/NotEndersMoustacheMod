@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.theendercore.not_enders_moustache.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AvatarRendererMixin",
+    "MannequinAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
